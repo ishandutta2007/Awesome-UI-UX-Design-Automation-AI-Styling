@@ -57,6 +57,7 @@ A comprehensive benchmark of premier hosted platforms and SaaS tools for UI/UX d
 | **[Galileo AI](https://usegalileo.ai)** 🔮 | Text-to-UI High-Fidelity Synthesis | **$40M Valuation** (Seed) | $19/month (Standard plan) | Free forever plan: 3 free generation credits upon signup, public design exploration | Generates multi-screen editable UI designs and semantic frontend web components from natural language prompts |
 | **[TeleportHQ](https://teleporthq.io)** 🛠️ | Low-Code Visual UI Builder & Exporter | **$25M Valuation** (Seed) | $15/editor/month (Professional plan) | Free forever plan: 1 project, 5MB asset storage, free hosting on teleporthq.app domain | Visual UI studio supporting real-time team collaboration, vision-to-code, and clean React/Vue/HTML export |
 | **[Fronty](https://fronty.com)** 🖼️ | Screenshot & Image-to-HTML/CSS AI | **$10M Valuation** (Bootstrapped) | $4.52/month (Pro plan) | Free forever plan: 1 project, 5MB storage, Fronty-subdomain hosting with watermark | AI computer vision engine converting uploaded PNG/JPEG mockups and screenshots into responsive HTML/CSS pages |
+| **[Kite](https://kite.new)** 🪁 | Agent-First Collaborative Design Canvas & MCP | **Pre-seed** (Bootstrapped, founded 2026) | $16/editor/month (Pro plan, billed annually) | Free forever plan: unlimited editors, 3 files, 200 agent actions/day | Hosted MCP server lets Claude, ChatGPT, Cursor and Codex draw real editable layers (frames, text, components, auto layout) on a shared canvas; copy frames as HTML/React/Tailwind or to Figma |
 
 ---
 
